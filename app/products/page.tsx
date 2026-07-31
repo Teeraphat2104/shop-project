@@ -34,8 +34,8 @@ export default async function ProductsPage({
     .select("*")
     .order("name");
 
-  if (productsError) console.error("Products error:", productsError);
-  if (categoriesError) console.error("Categories error:", categoriesError);
+  if (productsError) console.error("Products error:", JSON.stringify(productsError));
+  if (categoriesError) console.error("Categories error:", JSON.stringify(categoriesError));
 
   return (
     <div className="container mx-auto px-4 py-8">

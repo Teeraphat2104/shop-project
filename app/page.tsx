@@ -17,8 +17,8 @@ export default async function Home() {
     .select("*")
     .limit(6);
 
-  if (productsError) console.error("Products error:", productsError);
-  if (categoriesError) console.error("Categories error:", categoriesError);
+  if (productsError) console.error("Products error:", JSON.stringify(productsError));
+  if (categoriesError) console.error("Categories error:", JSON.stringify(categoriesError));
 
   return (
     <div>

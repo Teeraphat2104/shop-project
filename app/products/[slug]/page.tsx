@@ -27,7 +27,7 @@ export default async function ProductPage({
     .eq("slug", slug)
     .single();
 
-  if (productError) console.error("Product error:", productError);
+  if (productError) console.error("Product error:", JSON.stringify(productError));
 
   if (!product) notFound();
 
